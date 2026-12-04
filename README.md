@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>ERP Analyst · Data Science · Business Intelligence · AI &amp; Automation</strong>
+  <strong>Systems Implementation · Data Science · Business Intelligence · AI &amp; Automation</strong>
 </p>
 
 <p align="center">
