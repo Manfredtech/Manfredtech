@@ -1,64 +1,97 @@
-INTECLIGENCIA
-Alfredo Mota Martínez
-Data Science | Business Intelligence | Systems Implementation | AI
+<p align="center">
+  <img src="./profile-banner.svg" alt="Alfredo Mota Martínez — Data Science, Business Intelligence, ERP, AI and Automation" width="100%" />
+</p>
 
-Turning data into intelligent business decisions.
+<p align="center">
+  <strong>ERP Analyst · Data Science · Business Intelligence · AI &amp; Automation</strong>
+</p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/alfredomota-ia-pm-data/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://intecligencia.com.mx/">IntecligencIA</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Manfredtech?tab=repositories">Repositories</a>
+</p>
 
- LinkedIn
+<p align="center">Mexico City, Mexico · Open to professional collaboration</p>
 
- IntecligencIA
+---
 
- Mexico City
+## About me
 
+I combine professional experience in ERP support, access management, information security and business process automation with applied training in data science and business intelligence. My focus is translating business requirements into reliable data workflows, meaningful metrics and evidence-based recommendations.
 
-About Me
-ERP and Data Science professional focused on business analytics, data integration, predictive modeling and intelligent process automation.
+Through **IntecligencIA**, I explore practical applications of artificial intelligence, analytics and automation for business processes.
 
-Technical Skills
-Programming & Data Science
-Python
+**En español:** Integro mi experiencia en sistemas empresariales y automatización con Ciencia de Datos, inteligencia de negocios y modelos predictivos para transformar información en decisiones empresariales.
 
-SQL
+## Professional focus
 
-Pandas
+| Business analytics & BI | Data science & machine learning |
+| :--- | :--- |
+| KPI design, dashboards and commercial insights | EDA, statistical analysis, regression and classification |
+| **Data engineering & databases** | **ERP, AI & automation** |
+| ETL, relational modeling, SQL and data quality | ERP support, access controls and workflow automation |
 
-NumPy
+## Technical toolkit
 
-Scikit-learn
+| Area | Technologies and methods |
+| :--- | :--- |
+| Programming & analysis | `Python` · `SQL / T-SQL` · `Pandas` · `NumPy` |
+| Machine learning | `scikit-learn` · `KNN` · `SVM` · `Decision trees` · `K-Means` · `PCA` |
+| Statistical & predictive analytics | `SciPy` · `statsmodels` · `Regression` · `ARIMA` · `SARIMA` |
+| Data engineering | `SQL Server` · `Azure SQL Database` · `SQLite` · `ETL` · `Relational modeling` |
+| Business intelligence | `Power BI` · `DAX` · `Power Query` · `Matplotlib` · `Seaborn` · `Plotly` |
+| Development & automation | `GitHub` · `Jupyter` · `VS Code` · `VBA` · `Make` · `Zapier` |
+| Enterprise systems | `ERP support` · `Access management` · `SoD` · `SAP S/4HANA training` |
 
-Statsmodels
+## Selected projects
 
+### 01 / End-to-end sales analytics & forecasting
 
-Databases & Cloud
-SQL Server
+**Data Science capstone · EBAC**
 
-Azure SQL
+A commercial analytics solution integrating data preparation, relational modeling, exploratory analysis, product segmentation and time-series forecasting with an executive Power BI report.
 
-SQLite
+**Stack:** Python · SQL Server · Azure SQL · K-Means · ARIMA/SARIMA · Power BI
 
+**Deliverables:** documented Jupyter Notebook, SQL scripts, data dictionary, dashboard and analytical visualizations.
 
-Business Intelligence & ERP
-Power BI
+*Repository currently private. Commercial data and project results are not publicly distributed pending authorization.*
 
-DAX
+### 02 / Sales analytics with Azure SQL
 
-Power Query
+Relational database modeling, data loading, validation and analytical SQL queries for commercial reporting.
 
-SAP S/4HANA
+**Stack:** SQL Server · Azure SQL Database · Python · VS Code
 
-ERP
+### 03 / Retail gift card analytics
 
+Sales and inventory analysis focused on product performance, store comparison and replenishment opportunities.
 
-Development & Automation
-GitHub
+**Stack:** Python · Pandas · SQLite · Jupyter
 
-Jupyter
+### 04 / Customer segmentation with RFM
 
-VS Code
+Exploratory customer segmentation using recency, frequency and monetary value, supported by unsupervised learning.
 
-Make
+**Stack:** Python · K-Means · Pandas · scikit-learn
 
-Zapier
+*Additional project repositories will be linked here once prepared for public release.*
 
-VBA
+## Professional experience & approach
+
+- ERP access administration and second-level functional support.
+- Information security, segregation of duties and access lifecycle management.
+- Business process automation and cross-functional collaboration.
+- Data quality checks, reproducible analysis and clear documentation.
+- Model evaluation against baselines, with transparent communication of limitations.
+
+## Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/alfredomota-ia-pm-data/"><strong>LinkedIn — professional network</strong></a>
+  &nbsp; | &nbsp;
+  <a href="https://intecligencia.com.mx/"><strong>IntecligencIA — website</strong></a>
+</p>
+
+<p align="center"><sub>Inteligencia Artificial con Talento Natural · Built around data, technology and business value.</sub></p>
